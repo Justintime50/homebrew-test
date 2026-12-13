@@ -10,7 +10,7 @@ class GithubActionsTest < Formula
   url "https://github.com/justintime50/github-actions-test/archive/refs/tags/v0.2.0.tar.gz"
   sha256 "792b068a8cfc19b3b78db9464dc872a08564cd6fcb9f273d2ec625a50d7662c2"
 
-  depends_on "python@3.15"
+  depends_on "python@3.14"
 
   resource "certifi" do
     url "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz"
