@@ -10,7 +10,8 @@ class Muffinscript < Formula
   license "MIT"
 
   def install
-    libexec.install "muffin"\nbin.install_symlink libexec/"muffin/muffin" => "muffin"
+    libexec.install "muffin"
+    bin.install_symlink libexec/"muffin/muffin" => "muffin"
   end
 
   test do
